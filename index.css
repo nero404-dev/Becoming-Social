@@ -1,0 +1,960 @@
+.landing {
+    background-image: url('pictures/Gradient_Background-Becoming_Social.png'); /* Replace with your image */
+    background-size: cover;
+    background-position: center 100%;
+    height: 100vh; /* Full height of the viewport */
+    box-shadow: 2px 2px 6px 5px #000000ac;
+
+    /* background-color: rgba(0,0,0,0.7);
+    background-blend-mode: multiply; */
+    
+    transition: background-image 1.2s ease-in-out;
+}
+
+.landing .header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+    text-align: center;
+    align-self: center;
+}
+
+.landing .header nav {
+    width: 100%;
+    /* background-color: rgba(202, 202, 202, 0.023); */
+    background-color: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    /* position: sticky; */
+    position: fixed;
+    top: 0;
+    /* makes nav “borrow” the header’s background */
+    /* background: inherit; */
+    z-index: 2;
+
+    box-shadow: 2px 2px 8px 5px #00000090;
+}
+
+.landing .header nav .nav {
+    width: 90%;
+    margin: 0 auto;
+    padding: 0px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.landing .header nav .col {
+    margin: auto 0;
+}
+
+/* .landing .header nav .col-2 .dashes span {
+    color: var(--grey-1);
+    font-size: 30px;
+    transition: 0.4s;
+}
+
+.landing .header nav .col-2 .dashes:hover span {
+    color: var(--gold-1);
+} */
+
+.landing .header nav .resp {
+    display: none;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn {
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+    margin: -20px;
+    cursor: pointer;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn .hamburger {
+    width: 35px;
+    height: 20px;
+    position: relative;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn .hamburger .hamburger-line {
+    height: 2px;
+    position: absolute;
+    right: 0;
+    /* left: 0; */
+    background-color: var(--sky);
+    transform-origin: 0 0;
+    transform: translate3d(0, 0, 0);
+    transition: all 0.25s cubic-bezier(0.63, 0.29, 0.17, 1.345);
+    width: 100%;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn .hamburger .hamburger-line-top {
+    top: 0;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn .hamburger .hamburger-line-middle {
+    top: 9px;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn .hamburger .hamburger-line-bottom {
+    bottom: 0;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn:hover .hamburger-line {
+    background-color: var(--blue);
+}
+
+/* Add stagger effect */
+.landing .header nav .col-2 .dashes .mob-menu-btn:hover .hamburger-line-top {
+    width: 100%; /* stays full */
+    transition-delay: 0s;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn:hover .hamburger-line-middle {
+    width: 50%; /* half */
+    transition-delay: 0.1s;
+}
+
+.landing .header nav .col-2 .dashes .mob-menu-btn:hover .hamburger-line-bottom {
+    width: 25%; /* quarter */
+    transition-delay: 0.2s;
+}
+
+.landing .header nav .desktop {
+    display: block;
+    padding: 20px 0;
+}
+
+.landing .header nav .desktop a {
+    margin: auto 0 auto 20px;
+    text-decoration: none;
+    font-family: var(--font-2);
+    font-size: 20px;
+    color: var(--sky);
+    transition: 0.4s ease-in-out;
+}
+
+.landing .header nav .desktop a:hover {
+    color: var(--blue);
+}
+
+.landing .header nav .desktop a.active {
+    color: var(--green);
+}
+
+.landing .header nav .desktop a.active:hover {
+    color: var(--green);
+    cursor: default;
+}
+
+.landing .header nav .col-1 {
+    width: 20%;
+}
+
+.landing .header nav .col-1 .logo {
+    width: 100%;
+    margin: auto;
+}
+
+.landing .header nav .col-1 .logo a {
+    text-decoration: none;
+}
+
+.landing .header nav .col-1 .logo a img {
+    width: 100%;
+    height: 100%;
+    margin: auto 0;
+    align-self: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+.landing .header nav .col-1 .logo a img:hover {
+    filter: brightness(0.6);
+}
+
+/* <---> */
+
+.landing .header .intro {
+    position: relative;
+    width: 100%;
+    height: 110vh;
+    display: flex;
+    align-items: center;
+}
+
+.landing .header .intro .in-intro {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.landing .header .intro .in-intro .title {
+    display: block;
+    text-align: center;
+    width: 70%;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+}
+
+.landing .header .intro .in-intro .title h2 {
+    font-size: 26px;
+    width: 95%;
+    margin: 0 auto;
+    text-transform: uppercase;
+    color: var(--green);
+    letter-spacing: 5px;
+    font-family: var(--font-2);
+    font-weight: 600;
+    font-style: normal;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.landing .header .intro .in-intro .title h1 {
+    font-size: 64px;
+    width: 95%;
+    margin: 35px auto;
+    text-transform: uppercase;
+    color: var(--sky);
+    /* letter-spacing: 5px; */
+    line-height: 70px;
+    font-family: var(--font-2);
+    font-weight: 600;
+    font-style: normal;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.landing .header .intro .in-intro .title .btn {
+    margin: 35px 0;
+}
+
+.landing .header .intro .in-intro .title .btn a {
+    text-decoration: none;
+}
+
+.landing .header .intro .in-intro .title .btn a button {
+    padding: 15px 60px;
+    color: var(--sky);
+    background-color: transparent;
+    border: 2px solid var(--blue);
+    letter-spacing: 3px;
+    font-family: var(--font-1);
+    text-transform: uppercase;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.landing .header .intro .in-intro .title .btn a button:hover {
+    border: 2px solid var(--green);
+}
+
+/* <---> */
+
+.sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 4;
+    top: 0;
+    left: 0;
+    /* filter: saturate(0.3); */
+    background-color: rgba(0,0,0,0.9); /* overlay */
+    background-blend-mode: multiply; /* or multiply, overlay, etc. */
+    background-size: cover;
+    background-position: center 100%;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+    padding: 60px 0;
+
+    /* transition split */
+    transition:
+        width 0.8s ease-in-out;      /* sliding animation */
+}
+
+.sidenav::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 1;
+    transition: opacity 0.6s ease-in-out;
+    z-index: -1; /* stays behind links */
+}
+  
+.sidenav a {
+    text-decoration: none;
+    margin: 10px 0;
+    color: var(--sky);
+    display: block;
+    width: fit-content;
+    font-size: 32px;
+    font-family: var(--font-2);
+}
+
+.sidenav a:hover {
+    color: var(--blue);
+}
+
+.sidenav a .fa {
+    padding-right: 5px;
+}
+
+.sidenav-links a.active {
+    color: var(--green);
+}
+
+.sidenav-links a.active:hover {
+    color: var(--green);
+    cursor: default;
+}
+
+.sidenav .resp-social-links {
+    display: flex;
+    padding: 8px 8px 8px 0;
+    margin: 35px 0 100px 100px;
+}
+
+.sidenav .resp-social-links a {
+    font-size: 28px;
+    padding: 0;
+    margin: 0 25px 0 0;
+    color: var(--sky);
+    transition: 0.4s;
+}
+
+.sidenav .resp-social-links a:hover {
+    color: var(--blue);
+}
+  
+.sidenav .closebtn {
+    position: absolute;
+    top: 0px;
+    right: 30px;
+    font-size: 52px;
+    padding: 5px 20px;
+    /* margin-right: 50px; */
+    color: var(--sky);
+    transition: 0.2s;
+}
+
+.sidenav .closebtn:hover {
+    color: var(--blue);
+    transform: scale(80%, 80%);
+}
+
+.sidenav .separator {
+    width: 40%;
+    margin: 20px auto;
+}
+
+/* <---> */
+
+.about .content {
+    display: flex;
+}
+
+.about .intro {
+    width: 60%;
+    margin: auto 0;
+    padding: 35px 0;
+}
+
+.about .intro .title {
+    color: #000;
+}
+
+.about .image {
+    width: 30%;
+    margin: auto;
+}
+
+.about .image img {
+    width: 100%;
+    height: 100%;
+}
+
+.about .link-container {
+    display: block;
+    width: 100%;
+}
+
+.about .link-container .link {
+    width: 100%;
+    margin: 60px 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.about .link-container .link a {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-family: var(--font-2);
+    font-size: 18px;
+    color: var(--black);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.about .link-container .link a span {
+    margin-right: 10px;
+}
+
+.about .link-container .link a:hover .arrow-icon {
+    width: 120px;
+}
+
+.about .link-container .link a .arrow-icon {
+    transition: 0.4s;
+}
+
+.about .link-container .link a .arrow-icon::before {
+    background: var(--blue);
+}
+
+.about .link-container .link a .arrow-icon::after {
+    border-top: 2px solid var(--blue);
+}
+
+.about .link-container .link a .arrow-right::after {
+    border-right: 2px solid var(--blue);
+}
+
+/* <---> */
+
+.the-separator {
+    padding: 35px 0;
+}
+
+/* <---> */
+
+.clients .clients-logos {
+    width: 100%;
+    margin: 35px 0;
+}
+
+.clients .clients-logos img {
+    width: 100%;
+    height: 100%;
+}
+
+.clients .clients-links {
+    margin: 35px 0;
+    display: block;
+    column-count: 3;
+}
+
+.clients .clients-links a {
+    display: flex;
+    margin: 0 auto;
+    padding: 10px 0;
+    width: fit-content;
+    color: var(--blue);
+    text-decoration: underline;
+    transition: 0.4s;
+}
+
+.clients .clients-links a:hover {
+    color: var(--black);
+}
+
+/* <---> */
+
+.location .iframe {
+    width: 100%;
+    height: 65vh;
+}
+
+.location .iframe iframe {
+    border: none;
+    width: 100%;
+    height: 100%;
+    filter: brightness(0.6);
+    transition: 0.4s ease-in-out;
+}
+
+.location .iframe iframe:hover {
+    filter: brightness(1);
+}
+
+/* <---> */
+
+.press {
+    background-color: var(--black);
+    box-shadow: 2px 2px 6px 5px #000000ac;
+}
+
+.press .title {
+    color: var(--sky);
+}
+
+.press .cats {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.press .cats hr {
+    border: 1px solid var(--green);
+    /* transform: scale(70%, 70%); */
+    transform: scale(0.7, 0.7); /* same as 60% */
+    transform-origin: center;
+}
+
+.press .cats .cat {
+    padding: 35px 0 0 0;
+    margin: 0 35px;
+}
+
+.press .cats .cat a {
+    text-decoration: none;
+    width: fit-content;
+}
+
+.press .cats .cat a .image {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.press .cats .cat a .image img {
+    width: 100%;
+    height: 100%;
+    transition: 0.4s ease-in-out;
+}
+
+.press .cats .cat:hover a .image img {
+    filter: brightness(0.6);
+}
+
+.press .link-container {
+    display: block;
+    width: 100%;
+    padding: 20px 0 60px 0;
+}
+
+.press .link-container .link {
+    width: 100%;
+    margin: 35px 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.press .link-container .link a {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-family: var(--font-2);
+    font-size: 18px;
+    color: var(--sky);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.press .link-container .link a span {
+    margin-right: 10px;
+}
+
+.press .link-container .link a:hover .arrow-icon, .press .cats .cat:hover .link-container .link a .arrow-icon {
+    width: 120px;
+}
+
+.press .link-container .link a .arrow-icon {
+    transition: 0.4s;
+}
+
+.press .link-container .link a .arrow-icon::before {
+    background: var(--blue);
+}
+
+.press .link-container .link a .arrow-icon::after {
+    border-top: 2px solid var(--blue);
+}
+
+.press .link-container .link a .arrow-right::after {
+    border-right: 2px solid var(--blue);
+}
+
+/* <---> */
+
+.whyus .cats {
+    display: flex;
+    justify-content: space-evenly;
+    column-gap: 20px;
+}
+
+.whyus .cats .cat {
+    position: relative;
+    cursor: grab;
+    background-color: var(--sky);
+    border: 1px solid var(--green);
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 35px 0;
+    box-shadow: var(--box-shadow-before-hover);
+    transition: 0.4s;
+}
+
+.whyus .cats .cat:hover {
+    box-shadow: var(--box-shadow-after-hover);
+}
+
+.whyus h2 {
+    color: var(--blue);
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--green);
+}
+
+/* <---> */
+
+footer {
+    height: fit-content; /* Full height of the viewport */
+    box-shadow: 2px 2px 6px 5px #000000ac;
+
+    background-color: var(--black);
+}
+
+footer .footer {
+    width: 90%;
+    margin: 0 auto;
+    padding: 30px 0 0 0;
+}
+
+footer .footer .row-1 .logo {
+    width: 35%;
+    margin: 60px auto;
+}
+
+footer .footer .row-1 .logo img {
+    width: 100%;
+    height: 100%;
+    filter: brightness(0.6);
+    transition: 0.4s;
+}
+
+footer .footer .row-1 .logo img:hover {
+    filter: brightness(1);
+}
+
+footer .footer .row-2 {
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+}
+
+footer .footer .row-2 .col {
+    width: 100%;
+}
+
+footer .footer .row-2 .col h3 {
+    color: var(--green);
+    border-bottom: 1px solid var(--blue);
+    /* border-image: linear-gradient(to right, var(--blue) 0 50%, var(--orange) 50% 100%) 1; */
+    padding-bottom: 5px;
+    font-family: var(--font-1);
+    text-transform: uppercase;
+    margin: 0 0 20px 0;
+}
+
+footer .footer .row-2 .col-1 p {
+    margin: 15px 0;
+    color: var(--grey-3);
+    line-height: 26px;
+    font-size: 16px;
+}
+
+footer .footer .row-2 .col-1 .social-media {
+    text-align: left;
+    margin: 30px 0;
+}
+
+footer .footer .row-2 .col-1 .social-media a {
+    margin: 0 15px 0 0;
+    text-decoration: none;
+    color: var(--grey-3);
+    font-size: 24px;
+    transition: 0.4s;
+}
+
+footer .footer .row-2 .col-1 .social-media a:hover {
+    color: var(--green);
+}
+
+footer .footer .row-2 .col-3 a {
+    display: block;
+    width: fit-content;
+    margin: 15px 0;
+    text-decoration: none;
+    color: var(--grey-3);
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+footer .footer .row-2 .col-3 a:hover {
+    color: var(--grey-1);
+}
+
+footer .footer .row-2 .col-4 a {
+    display: block;
+    width: fit-content;
+    margin: 20px 0;
+    text-decoration: none;
+    color: var(--grey-3);
+    font-size: 16px;
+    line-height: 30px;
+    transition: 0.3s;
+}
+
+footer .footer .row-2 .col-4 a:hover {
+    color: var(--grey-1);
+}
+
+footer .footer .row-2 .col-4 a .fa {
+    padding-right: 10px;
+    color: var(--blue);
+    font-size: 20px;
+}
+
+footer .separator {
+    display: flex; /* Use flexbox to align items */
+    align-items: center; /* Center items vertically */
+    text-align: center; /* Center the image */
+    margin: 30px 0; /* Add some vertical spacing */
+}
+
+footer .separator .line {
+    flex-grow: 1; /* Allow the line to grow and fill space */
+    height: 0px; /* Set the height of the line */
+    background-color: unset; /* Set the color of the line */
+    margin: 0; /* Add some spacing around the lines */
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+footer .separator .line-1 {
+    border-image: linear-gradient(to right, var(--blue) 0 50%, var(--green) 50% 100%) 1;
+}
+
+footer .separator .line-2 {
+    border-image: linear-gradient(to right, var(--green) 0 50%, var(--blue) 50% 100%) 1;
+}
+
+footer .separator .separator-image {
+    width: 2%;
+    max-width: 10%; /* Set a max width for the image */
+    height: auto; /* Maintain aspect ratio */
+    margin: 0 15px;
+}
+
+footer .row-3 {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 0 30px 0;
+}
+
+footer .row-3 {
+    align-self: center;
+}
+
+footer .row-3 p {
+    text-align: center;
+    font-size: 12px;
+    line-height: 18px;
+    margin: 0;
+    color: var(--grey-3);
+}
+
+footer .row-3 .col-2 p a {
+    color: var(--grey-3);
+    text-decoration: underline;
+    transition: 0.4s;
+}
+
+footer .row-3 .col-2 p a:hover {
+    color: var(--grey-1);
+}
+
+/* <---> */
+
+@media screen and (max-width: 432px) {
+    .landing .header nav .resp {
+        display: block;
+    }
+    .landing .header nav .desktop {
+        display: none;
+    }
+    .landing .header nav .col-1 {
+        width: 40%;
+    }
+    .landing .header .intro {
+        height: 110vh;
+    }
+    .landing .header .intro .in-intro .title {
+        width: 95%;
+    }
+    .landing .header .intro .in-intro .title h2 {
+        font-size: 20px;
+        width: 100%;
+    }
+    .landing .header .intro .in-intro .title h1 {
+        width: 100%;
+        font-size: 38px;
+        margin: 35px auto;
+        line-height: 52px;
+    }
+    .landing .header .intro .in-intro .title .btn a button {
+        padding: 10px 40px;
+        font-size: 14px;
+    }
+
+    .sidenav .sidenav-links {
+        width: unset;
+        margin: 0 0 0 0;
+        padding: 20px 0;
+        column-count: 1;
+    }
+    .sidenav a {
+        padding: 10px 0 10px 32px;
+        font-size: 24px;
+    }
+    .sidenav .resp-social-links {
+        padding: 8px 8px 8px 32px;
+        margin: 35px 0 100px 0;
+    }
+    .sidenav .resp-social-links a {
+        font-size: 26px;
+        margin: 0 20px 0 0;
+    }
+    .sidenav .closebtn {
+        right: 10px;
+        padding: 5px 10px;
+    }
+    .sidenav .separator {
+        width: 70%;
+        margin: 20px auto;
+    }
+
+    .about .content {
+        display: block;
+    }
+    .about .intro {
+        width: 100%;
+        margin: 0 auto;
+    }
+    .about .image {
+        width: 100%;
+    }
+
+    .clients .clients-links {
+        column-count: 1;
+    }
+    .clients .clients-links a {
+        display: block;
+        margin: 20px auto;
+        padding: 0;
+    }
+
+    .locations .iframes {
+        justify-content: unset;
+        flex-wrap: wrap;
+    }
+    .locations .iframes .iframe {
+        margin: 10px 0;
+        flex: 1 1 150px; /* grow, shrink, base width */
+        min-width: 120px; /* prevent being too small */
+        max-width: 100%; /* optional limit */
+        height: 20vh;
+    }
+
+    .press .cats {
+        display: block;
+        justify-content: unset;
+    }
+    .press .cats .cat {
+        margin: 0;
+    }
+    .press .cats .cat a .image {
+        width: 70%;
+    }
+
+    .whyus .cats {
+        display: block;
+        justify-content: unset;
+        column-gap: unset;
+    }
+
+    .special-nights .cats {
+        display: block;
+        justify-content: unset;
+        column-gap: unset;
+    }
+    .special-nights .cats .cat {
+        margin: 20px 0;
+    }
+    .special-nights .cats .cat .image {
+        opacity: 0.7;
+    }
+
+    .gallery-item {
+        min-width: calc(100% / 1); /* or /6 for 6 images */
+        height: 85vh; /* or whatever you want */
+    }
+    .gallery-item::before {
+        background-color: rgba(0, 0, 0, 0.3);
+    }
+
+    .services .intro {
+        width: 90%;
+    }
+    .services .cats {
+        display: block;
+        justify-content: unset;
+        column-gap: unset;
+    }
+    /* .services .cats .cat {
+        margin: 20px 0;
+    } */
+    .services .cats .cat .content .text {
+        opacity: 1;
+    }
+    
+    footer .footer {
+        width: 90%;
+    }
+    footer .footer .row-1 .logo {
+        width: 50%;
+    }
+    footer .footer .row-2 {
+        display: block;
+        gap: unset;
+        justify-content: unset;
+    }
+    footer .footer .row-2 .col {
+        margin: 50px 0;
+    }
+    footer .row-2 .col-1 .social-media a {
+        flex-wrap: wrap;
+    }
+    /* footer .footer .row-2 .navs {
+        column-count: 1;
+    } */
+    footer .separator .separator-image {
+        width: 7%; /* Set a max width for the image */
+    }
+    footer .row-3 {
+        display: block;
+        justify-content: unset;
+    }
+    footer .row-3 .col-2 {
+        margin: 30px 0 0 0;
+        text-align: center;
+    }
+}
